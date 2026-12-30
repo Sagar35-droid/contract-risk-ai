@@ -1,0 +1,49 @@
+{
+  "dataset_path": "/app/applet/contract-risk-ai/data/raw/contract_clauses.csv",
+  "raw_row_count": 90,
+  "clean_row_count": 90,
+  "missing_values_raw": {
+    "clause_id": 0,
+    "category": 0,
+    "clause_text": 0,
+    "risk_level": 0,
+    "label_rationale": 0
+  },
+  "duplicate_clause_rows": 0,
+  "exact_duplicate_count": 0,
+  "normalized_duplicate_group_count": 0,
+  "conflicting_label_group_count": 0,
+  "empty_text_row_count": 0,
+  "invalid_label_row_count": 0,
+  "class_distribution": {
+    "LOW": 36,
+    "MEDIUM": 25,
+    "HIGH": 29
+  },
+  "category_distribution": {
+    "Limitation of Liability": 9,
+    "Indemnification": 9,
+    "Termination": 9,
+    "Confidentiality": 8,
+    "Intellectual Property": 8,
+    "Payment Terms": 8,
+    "Data Privacy & Security": 8,
+    "Governing Law & Dispute": 8,
+    "Auto-Renewal": 6,
+    "Warranties & SLA": 5,
+    "Non-Compete & Exclusivity": 5,
+    "Assignment & Modification": 4,
+    "Force Majeure": 3
+  },
+  "word_count_stats": {
+    "min": 16,
+    "max": 31,
+    "mean": 23.07,
+    "median": 23.0
+  },
+  "limitations": [
+    "Educational curated dataset (small sample size relative to production legal corpora).",
+    "Does not capture jurisdiction-specific statutes, case precedent, or negotiated commercial context.",
+    "Class labels reflect general commercial risk-screening heuristics, not formal legal validity."
+  ]
+}

@@ -1,0 +1,48 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local SQLite databases & journals
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Transient uploads (keep folder placeholder)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Per-analysis generated user reports (keep static project evaluation reports)
+reports/report_*.json
+reports/report_*.md
+reports/report_*.pdf
+
+# Logs & temp files
+*.log
+*.tmp
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Note: Required portfolio artifacts in models/ (best_risk_model.joblib,
+# best_tfidf_vectorizer.joblib, model_metrics.json, reference_clauses.faiss,
+# reference_clauses_meta.json) and reports/confusion_matrix_*.png are intentionally
+# NOT ignored so the repository works out of the box after cloning.

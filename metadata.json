@@ -1,0 +1,6 @@
+{
+  "name": "Contract Risk AI",
+  "description": "Intelligent contract analysis and risk detection system combining clause segmentation, ML risk scoring, reference clause RAG, and Gemini-powered explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+# Core Data & ML
+numpy>=1.26.4,<2.2.0
+pandas>=2.2.2,<2.3.0
+scikit-learn>=1.5.0,<1.7.0
+joblib>=1.4.2,<1.5.0
+matplotlib>=3.9.0,<3.11.0
+
+# PDF & NLP
+pypdf>=5.0.0,<6.0.0
+# Optional / unused by core deterministic preprocessing (zero NLTK runtime dependency):
+# nltk>=3.9.1,<4.0.0
+
+# Optional OCR fallback for scanned image PDFs (also requires system Tesseract OCR binary)
+# pypdfium2>=4.30.0,<5.0.0
+# pytesseract>=0.3.13,<0.4.0
+
+# PDF Report Export
+reportlab>=4.2.5,<4.4.0
+
+# RAG & Embeddings
+sentence-transformers>=3.0.1,<4.0.0
+faiss-cpu>=1.8.0,<1.11.0
+
+# Generative AI (Gemini)
+google-genai>=1.0.0,<2.0.0
+
+# Backend & Config
+fastapi>=0.115.0,<0.116.0
+uvicorn[standard]>=0.30.0,<0.35.0
+python-multipart>=0.0.12,<0.1.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.5.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Database
+sqlalchemy>=2.0.35,<2.1.0
+
+# Frontend
+streamlit>=1.39.0,<1.43.0
+requests>=2.32.3,<3.0.0
+
+# Testing
+pytest>=8.3.3,<9.0.0
+httpx>=0.27.2,<0.29.0
